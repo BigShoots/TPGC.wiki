@@ -13,7 +13,7 @@ The same connection is used by [LG Auto Cal](LG-Auto-Cal) and by the TV's intern
 
 Choose **Devices > LG TV...**. The window has four cards: **LG TV connection**, **TV**, **Display Control** and **Calibration History**. The **TV** and **Display Control** cards appear once the TV is connected.
 
-![The LG TV window before a TV is connected](images/lg-tv.png)
+![The LG TV window with a connected TV](images/lg-tv.png)
 
 The **LG TV connection** card also appears on the **Auto Cal** sub-tab of the **Calibration** tab, and in **Devices > Pattern Generator...** when the generator is **LG TV (internal)**. All three show the same connection.
 
@@ -65,6 +65,8 @@ The **Calibration mode** tick box puts the TV into its calibration mode for the 
 
 **Display Control** shows the picture settings of the current input and picture mode as a grid of sliders and lists. Change a value and TPGC writes it to the TV and reads it back. A value the TV refuses goes back to what the TV last reported.
 
+![Display Control grid](images/lg-display-control.png)
+
 The grid starts from this list of controls:
 
 | Group | Controls |
@@ -95,6 +97,8 @@ The **TV verification** panel at the bottom of the card checks what this TV supp
 ## Calibration History
 
 Every final calibration that Auto Cal uploads is kept under **Calibration History**, in three groups: **1D LUTs**, **3D LUTs** and **DV Configs**. Each entry shows what made it (Greyscale Auto Cal, Full Auto Cal, Tone Mapping Shadow Fix, 3D LUT or Dolby Vision configuration), the date, signal, picture mode, TV model and, where it applies, the calibrated peak.
+
+![Calibration History](images/lg-calibration-history.png)
 
 | Button | What it does |
 | --- | --- |

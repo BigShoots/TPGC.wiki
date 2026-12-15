@@ -24,6 +24,8 @@ On the **Calibration** tab, the strip above the charts has three sub-tabs: **Gre
 
 ![Auto Cal sub-tab of the Calibration tab](images/calibration-autocal.png)
 
+The picture shows the tab with a TV connected and **Signal** set to HDR10.
+
 The tab offers **Full Auto Cal** and, under **Individual steps**, the single stages for the current signal:
 
 | Signal | Individual steps |

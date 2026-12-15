@@ -22,7 +22,7 @@ A 3D LUT is a table that maps every input colour to a corrected output colour. A
 
 Nothing is sent to the display. The LUT is saved to the LUT library and stays listed under **Solved LUTs**.
 
-The build dialog also has the tick box **Include greyscale (keep the neutral axis as measured, no grey correction)**.
+The build dialog also has the tick box **Include greyscale (correct the grey axis in the LUT; clear it to leave greys unchanged)**.
 
 If **Build 3D LUT** is unavailable, the line under the button says why: no series selected, no meter connected, or no pattern generator running.
 
