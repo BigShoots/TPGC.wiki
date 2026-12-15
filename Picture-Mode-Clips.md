@@ -1,6 +1,6 @@
 # Picture mode clips
 
-The picture mode clips are six short video files that put an LG TV into a known signal and picture mode. You need them only when the TV's own pattern generator, **LG TV (internal)**, shows the patches. This page explains why, which clip to play, and how to get the clips onto a USB stick.
+The picture mode clips are six short video files that put an LG TV into a known signal and picture mode. You need them only when the TV's own pattern generator, **LG TV (internal)**, shows the patches. This page explains why, which clip to play, where to download the clips, and how to get them onto a USB stick.
 
 ## Why the TV's generator needs a clip
 
@@ -26,6 +26,15 @@ TPGC asks for a clip only with this generator.
 The two HDR10 clips differ only in the mastering peak they signal. For a run on the **Calibration** tab, TPGC suggests the one closer to the mastering peak entered beside **HDR roll-off (BT.2390), mastering peak** under **Targets**. For a run started on the **3D LUT** tab it suggests the 1000 cd/m² clip.
 
 The clips are installed with TPGC, in the `ModeClips` folder next to the application.
+
+## Downloading the clips from GitHub
+
+You can also get the clips without TPGC, for example to put them on a stick from another computer:
+
+- [TPGC-picture-mode-clips.zip](https://github.com/BigShoots/TPGC/releases/download/v0.5.0/TPGC-picture-mode-clips.zip) holds all six clips (about 36 MB). It is one of the files of the [TPGC 0.5.0 release](https://github.com/BigShoots/TPGC/releases/tag/v0.5.0).
+- The [ModeClips folder](https://github.com/BigShoots/TPGC/tree/main/src/Tpgc.App/ModeClips) of the repository has the six files one by one. Open a file and use the download button at the top right of the page.
+
+Extract the zip and copy the `.mp4` files to a USB stick. Keep the file names, because TPGC refers to the clips by name.
 
 ## Copying the clips to a USB stick
 

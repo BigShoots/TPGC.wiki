@@ -84,7 +84,7 @@ Uses the generator inside the TV, so no HDMI source is needed. A video clip play
 
    ![The LG TV (internal) settings with the Picture mode clips card](images/generator-lg-internal.png)
 
-2. Put a USB stick in the computer and click **Copy clips to a USB stick...** in the **Picture mode clips** card.
+2. Put a USB stick in the computer and click **Copy clips to a USB stick...** in the **Picture mode clips** card. The clips can also be [downloaded from GitHub](Picture-Mode-Clips#downloading-the-clips-from-github).
 3. Move the stick to the TV. Play the clip for the signal you are calibrating, turn on repeat, and choose the picture mode to calibrate while it plays.
 4. Set **Signal** on the **Calibration** tab to match the clip, then measure a series or start Auto Cal. TPGC shows a reminder naming the clip. Click **Continue** once it is playing.
 

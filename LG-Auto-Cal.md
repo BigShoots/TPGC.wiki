@@ -6,7 +6,7 @@ LG Auto Cal calibrates an LG TV from the computer. TPGC shows the patches, reads
 
 - An LG TV connected in TPGC. See [LG TV control](LG-TV-Control).
 - A real meter, connected on the **Calibration** tab, with the right [meter profile](Meter-Profiles). Auto Cal does not run with the Simulated Meter.
-- A running pattern generator (**Devices > Pattern Generator...**). See [Pattern generators](Pattern-Generators). If you use **LG TV (internal)**, read [Picture mode clips](Picture-Mode-Clips) first.
+- A running pattern generator (**Devices > Pattern Generator...**). See [Pattern generators](Pattern-Generators). If you use **LG TV (internal)**, read [Picture mode clips](Picture-Mode-Clips) first. That page also says where to [download the clips from GitHub](Picture-Mode-Clips#downloading-the-clips-from-github).
 - The signal set to SDR, HDR10 or Dolby Vision under **Targets** on the **Calibration** tab. Auto Cal does not run in HLG.
 
 A 3D LUT can be uploaded only to TV models for which TPGC knows the 3D LUT size (17³ or 33³). On other models the 3D LUT stage reports that nothing can be uploaded.
