@@ -38,8 +38,8 @@ LG Auto Cal runs in SDR, HDR10 and Dolby Vision, from the **Auto Cal** sub-tab o
 
 | Signal | Colour stage |
 | --- | --- |
-| **SDR** | Measures a profiling series, solves a 3D LUT and uploads it to the picture mode. The default series is Hybrid 3³ (63 patches). Hybrid 5³ (161 patches) and Hybrid 9³ (765 patches) measure more of the colour volume and take longer. |
-| **HDR10** | Measures the 5-patch matrix series (white, red, green, blue and black) and uploads a 3D LUT built from it. The HDR tone map is uploaded from a measurement of 100% white. |
+| **SDR** | Builds a 3D LUT and uploads it to the picture mode. The recommended method is [Matrix + Fine tune](LG-Auto-Cal#matrix--fine-tune), which corrects the LUT with colours measured through it. You can choose a larger profiling series instead, from 45 to 765 patches. |
+| **HDR10** | Measures the 5-patch matrix series (white, red, green, blue and black) and uploads a 3D LUT built from it, then fine tunes it with colours measured on the TV. The HDR tone map is uploaded from a measurement of 100% white. |
 | **Dolby Vision** | Measures black, white, red, green and blue and uploads the Dolby Vision configuration (peak, black level and primaries) to the active Dolby Vision picture mode. |
 
 **Full Auto Cal** calibrates greyscale and then colour in one guided run, with optional before and after reports. To redo only the colour stage after greyscale, use **3D LUT only** (SDR and HDR10) or **DV Config** (Dolby Vision) under **Individual steps**.

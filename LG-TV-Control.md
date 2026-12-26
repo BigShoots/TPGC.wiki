@@ -85,6 +85,7 @@ The buttons at the top of the card:
 
 - **Refresh Settings** reads the values from the TV again.
 - **Reset Picture Mode** restores the TV's default picture settings for the current mode on this input: brightness, contrast, panel light, colour, sharpness, gamma, the white balance menu and the other picture controls. Calibration data uploaded to the TV (1D and 3D LUTs) is not wiped. TPGC asks before it does this.
+- **Remove Calibration** restores the factory calibration data of the current SDR picture mode.
 - **Apply to All Inputs** copies the current picture mode's settings to the same mode on every other input. What those inputs held for that mode is overwritten and cannot be restored, and the TV does not report which inputs changed. TPGC asks before it does this. Some TV generations do not support it, and TPGC says so.
 
 ### TV verification
@@ -103,6 +104,7 @@ Every final calibration that Auto Cal uploads is kept under **Calibration Histor
 | Button | What it does |
 | --- | --- |
 | **Reupload** | Writes the saved calibration to its picture mode again. |
+| **Fine tune** (3D LUTs) | Makes a saved LUT more accurate. See [below](#fine-tuning-a-3d-lut). |
 | **Download** | Saves the entry to a file: a 3D LUT as `.cube`, a 1D LUT as JSON (with its 3D LUT as a second `.cube` file when it has one), a Dolby Vision configuration as JSON. |
 | **✕** | Removes the entry from the history. The TV keeps whatever it holds. |
 
@@ -126,6 +128,14 @@ TPGC refuses a reupload, and sends nothing, in these cases:
 
 - A 1D LUT entry while a PGenerator is sending a different signal from the one the entry was made for.
 - A DV Config entry unless a PGenerator is connected with its Dolby Vision **Map mode** set to Relative. See [Output Signal](Output-Signal).
+
+### Fine tuning a 3D LUT
+
+Fine tune loads a saved 3D LUT on the TV, measures colours through it, corrects what is still off and measures again. Auto Cal already does this when you choose [Matrix + Fine tune](LG-Auto-Cal#matrix--fine-tune).
+
+1. Set the signal and picture mode the LUT was made for.
+2. Click **Fine tune** on the LUT and confirm. The LUT on the TV is replaced.
+3. Progress shows at the top of the history, with a **Stop** button. It usually takes 5 to 20 minutes in SDR and 15 to 25 minutes in HDR10.
 
 ## Other places the TV connection is used
 

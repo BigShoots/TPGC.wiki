@@ -7,7 +7,7 @@ TPGC (Test Pattern Generator and Calibration) is a desktop app for Windows that 
 ## Start here
 
 1. [Installation](Installation): download the installer and set up the meter driver.
-2. [Interface tour](Interface-Tour): the menus, the five tabs and the windows that open from them.
+2. [Interface tour](Interface-Tour): the menus, the tabs and the windows that open from them.
 3. [Workflows](Workflows): step-by-step guides for the common jobs.
 
 You can try the app before you own a meter. On the **Calibration** tab, choose **Simulated meter (no hardware)** under **Instrument** and measure a series.
@@ -18,6 +18,7 @@ You can try the app before you own a meter. On the **Calibration** tab, choose *
 | --- | --- |
 | Check how accurate my display is | [Measuring with a meter](Measuring-with-a-Meter) |
 | Calibrate an LG TV automatically | [LG Auto Cal](LG-Auto-Cal) |
+| Calibrate several LG picture modes unattended | [Automation](Automation) |
 | Calibrate an LG TV with no HDMI source | [Picture mode clips](Picture-Mode-Clips) |
 | Calibrate greyscale or colour by hand | [Workflows](Workflows#calibrate-greyscale-by-hand), [Calibrating colour](Calibrating-Colour) |
 | Build a 3D LUT for a video processor or madVR | [3D LUT](3D-LUT), [madVR and madTPG](madVR-and-madTPG) |

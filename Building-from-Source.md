@@ -1,6 +1,6 @@
 # Building from source
 
-You do not need to build anything to use TPGC: the installer on the [releases page](https://github.com/BigShoots/TPGC/releases) has everything. This page is for developers who want to build the app, run its tests or make an installer.
+You do not need to build anything to use TPGC: the installer on the [releases page](https://github.com/BigShoots/TPGC/releases) has everything. This page is for developers who want to build the app or make an installer.
 
 ## What is in the repository
 
@@ -15,12 +15,10 @@ TPGC is a C# application on .NET 10 with an Avalonia interface. The meter tools 
 | `src/Tpgc.Lg` | The LG webOS client: pairing, picture settings, calibration uploads and the TV's internal pattern generator. |
 | `src/Tpgc.Calibration` | The measurement runner, Auto Cal, 3D LUT and ICC profile building, and reports. |
 | `src/Tpgc.App` | The Avalonia application. |
-| `tests/` | xUnit test projects, with fake devices in place of meters, TVs and generators. |
-| `tools/` | A developer command line, a UI automation script and the script that makes the picture mode clips. |
 | `native/` | Build scripts for ArgyllCMS and the patch generator. |
 | `installer/` | The Windows installer script and the packaging scripts. |
 
-There are two solution files. `TPGC.sln` holds the app and its libraries. `TPGC.Development.sln` adds the test projects and `tools/Tpgc.DevCli`.
+`TPGC.sln` holds the app and its libraries.
 
 ## Prerequisites
 
@@ -53,14 +51,6 @@ Start the app from its project:
 ```sh
 dotnet run --project src/Tpgc.App
 ```
-
-Build and run the tests with the development solution:
-
-```sh
-dotnet test TPGC.Development.sln
-```
-
-The tests need no meter, TV or generator.
 
 ### Environment variables
 
@@ -136,16 +126,3 @@ Two more scripts in `installer/` make packages for other systems. Both run from 
 - `build-macos.ps1` makes `TPGC-<version>-macOS-arm64-TEST.zip`, a test package for Apple Silicon. It is ad-hoc signed and not notarized, so macOS asks the user to allow it once.
 - `build-linux.ps1` makes `TPGC-<version>-linux-x64.tar.gz`, which contains `install.sh` and `uninstall.sh` for a per-user install.
 
-## Developer tools
-
-| Tool | Use |
-| --- | --- |
-| `tools/Tpgc.DevCli` | A command line that exercises parts of TPGC without the interface: `discover`, `pgenerator <address>` and `patches <patch generator exe> ...`. Run it without arguments for the usage. |
-| `tools/ui/Drive-App.ps1` | Drives the TPGC window through UI Automation (press buttons, select tabs, open menus, save pictures of the window) for a development check. The step list is in the comment at the top of the script. |
-| `tools/mode-clips/build-mode-clips.ps1` | Builds the picture mode clips in `src/Tpgc.App/ModeClips`. It needs ffmpeg 7.1 or later with libx264 and libx265, and dovi_tool 2.x. See [Picture mode clips](Picture-Mode-Clips). |
-
-Example for the picture mode clips:
-
-```powershell
-.\tools\mode-clips\build-mode-clips.ps1 -Ffmpeg C:\ffmpeg\bin\ffmpeg.exe -DoviTool C:\tools\dovi_tool.exe
-```

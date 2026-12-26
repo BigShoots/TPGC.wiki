@@ -62,6 +62,8 @@ To read part of a series again:
 | **Clear selection** | Deselects the thumbnails. |
 | **Clear readings** | Removes the readings and charts of the tab. Settings are kept. |
 
+The charts belong to a signal mode. When you change the mode, the last readings of that mode come back, or the charts are empty if there are none.
+
 **Measure series** starts from empty charts. The other buttons add to what is there. If you read a grey or colour patch before any white has been measured, TPGC reads the white of the series first, because the analysis is scaled from it.
 
 A reading that stalls or fails is recovered once: the meter is restarted, the patch is shown again and it is read with a longer time limit.
@@ -95,6 +97,7 @@ For the 11, 21, HDR 30 and 101 point series, **Custom values...** opens a small 
 | **ColorChecker SG (up to 96)**, **SG skin tones (up to 19)** | The larger ColorChecker SG set, or only its skin tones. |
 | **Saturation sweep (24)** | Saturation steps for each primary and secondary. |
 | **HCFR constant luminance saturation sweep (30)** | A saturation sweep that holds each hue's luminance. |
+| **HDR content colours (up to 50)**, **extended (up to 120)** | Colours at the brightness they have in HDR pictures, such as skin, skies, plants and fire. For HDR10, and for Dolby Vision in Absolute map mode. |
 | **MacLeod-Boynton hue circle (37)**, **focal colours (8)**, **OSA-UCS map (64)** | Series for the cone chromaticity diagrams. Choosing one switches the chromaticity chart to the matching diagram. |
 
 ### Custom series

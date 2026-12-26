@@ -9,7 +9,7 @@ This page shows where things are in TPGC: the menus, the section tabs, the windo
 The main window has four parts, from top to bottom:
 
 - the **menu bar**: File, View, Devices, Options and Help,
-- the **section tabs**: Calibration, 3D LUT, Display Profiling, Meter Profiling and Patterns,
+- the **section tabs**: Calibration, 3D LUT, Display Profiling, Meter Profiling and Patterns, plus Automation while an LG TV is connected,
 - the section itself, which fills the window,
 - the **status bar**, with the pattern generator, meter and TV in use.
 
@@ -24,8 +24,9 @@ The work you do with a meter lives on the section tabs. Devices and settings ope
 | **Display Profiling** | Create an ICC profile for a computer display and apply it. See [Display profiling](Display-Profiling). |
 | **Meter Profiling** | Import, create and manage meter corrections (CCSS and CCMX). See [Meter profiles](Meter-Profiles). |
 | **Patterns** | Test images and videos for setting basic picture controls by eye. See [Diagnostic patterns](Diagnostic-Patterns). |
+| **Automation** | Run several LG calibrations unattended. Shown while an LG TV is connected. See [Automation](Automation). |
 
-**Ctrl+1** to **Ctrl+5** switch between the tabs in that order.
+**Ctrl+1** to **Ctrl+6** switch between the tabs in that order.
 
 ## Menus
 
@@ -44,7 +45,7 @@ See [Installation](Installation#your-data-folder) for more on the data folder an
 
 ### View
 
-**Calibration**, **3D LUT**, **Display Profiling**, **Meter Profiling** and **Diagnostic Patterns** switch to that section tab. **Live Information** (F9) shows or hides the panel on the right. **Full Screen** (F11) hides the window frame and taskbar; press F11 again to go back.
+**Calibration**, **3D LUT**, **Display Profiling**, **Meter Profiling**, **Diagnostic Patterns** and **Automation** switch to that section tab. **Live Information** (F9) shows or hides the panel on the right. **Full Screen** (F11) hides the window frame and taskbar; press F11 again to go back.
 
 ### Devices
 

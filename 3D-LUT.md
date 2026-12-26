@@ -39,7 +39,7 @@ If **Build 3D LUT** is unavailable, the line under the button says why: no serie
 
 In the hybrid methods, patches that appear in both the skeleton and the cube are measured once.
 
-With an HDR10 signal, only the matrix method is offered.
+With an HDR10 signal, only the matrix method is offered here. On an LG TV, [Auto Cal](LG-Auto-Cal#matrix--fine-tune) can fine tune that LUT with colours measured on the TV.
 
 When you load a series other than the matrix, it is also loaded on the **Color** sub-tab of the **Calibration** tab, where you can see its patches and measure it like any other series.
 

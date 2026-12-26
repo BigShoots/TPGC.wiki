@@ -20,6 +20,7 @@
 **LG TVs**
 - [LG TV control](LG-TV-Control)
 - [LG Auto Cal](LG-Auto-Cal)
+- [Automation](Automation)
 - [Picture mode clips](Picture-Mode-Clips)
 
 **Profiles and LUTs**
